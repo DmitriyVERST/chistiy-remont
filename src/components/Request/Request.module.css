@@ -1,0 +1,72 @@
+.section {
+  padding: 72px 0;
+  background: var(--color-dark);
+}
+.card {
+  display: grid;
+  gap: 40px;
+  padding: 35px 25px;
+  background: #343b38;
+  color: #fff;
+}
+.card > div > span {
+  color: #e5b49a;
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+.card h2 {
+  margin: 18px 0;
+  font: 400 clamp(38px, 5vw, 56px)/0.98 var(--font-display);
+  letter-spacing: -0.04em;
+}
+.card p {
+  max-width: 350px;
+  color: rgba(255, 255, 255, 0.62);
+  font-size: 14px;
+  line-height: 1.55;
+}
+.card form {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 20px;
+}
+.card label {
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 11px;
+}
+.card input {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  margin-top: 9px;
+  padding: 14px 0;
+  border: 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+  outline: 0;
+  background: transparent;
+  color: #fff;
+  font: 16px var(--font-body);
+}
+.card input:focus {
+  border-color: #e5b49a;
+}
+.card form span {
+  margin-left: 18px;
+  font-size: 18px;
+}
+.card small {
+  color: #e5b49a;
+  font-size: 12px;
+}
+@media (min-width: 960px) {
+  .section {
+    padding: 95px 0;
+  }
+  .card {
+    grid-template-columns: 1fr 1fr;
+    gap: 100px;
+    padding: 65px 75px;
+  }
+}

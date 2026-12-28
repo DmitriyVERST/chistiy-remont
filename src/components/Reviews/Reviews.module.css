@@ -1,0 +1,46 @@
+.section {
+  padding: 105px 0 115px;
+  background: var(--color-paper);
+}
+.grid {
+  display: grid;
+  gap: 18px;
+}
+.grid blockquote {
+  margin: 0;
+  padding: 29px;
+  border: 1px solid var(--color-line);
+}
+.stars {
+  color: var(--color-accent);
+  letter-spacing: 0.17em;
+  font-size: 12px;
+}
+.grid p {
+  min-height: 112px;
+  margin: 23px 0;
+  font: 400 21px/1.35 var(--font-display);
+}
+.grid footer {
+  display: flex;
+  gap: 12px;
+  flex-direction: column;
+  border-top: 1px solid var(--color-line);
+  padding-top: 15px;
+}
+.grid footer span {
+  font-size: 13px;
+  font-weight: 700;
+}
+.grid small {
+  color: var(--color-muted);
+  font-size: 11px;
+}
+@media (min-width: 960px) {
+  .grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .grid blockquote {
+    padding: 30px;
+  }
+}

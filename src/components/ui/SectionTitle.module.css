@@ -1,0 +1,22 @@
+.heading {
+  max-width: 590px;
+  margin-bottom: 45px;
+}
+.heading span {
+  display: block;
+  margin-bottom: 13px;
+  color: var(--color-accent);
+  font: 700 11px/1.2 var(--font-body);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+.heading h2 {
+  margin: 0;
+  font: 400 clamp(32px, 5vw, 52px)/1.05 var(--font-display);
+  letter-spacing: -0.035em;
+}
+.centered {
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+}

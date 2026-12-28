@@ -1,0 +1,60 @@
+.footer {
+  padding: 45px 0 25px;
+  background: #1e2624;
+  color: rgba(255, 255, 255, 0.65);
+  font-size: 12px;
+}
+.top {
+  display: grid;
+  gap: 25px;
+  padding-bottom: 42px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #fff;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+.logo span {
+  display: grid;
+  place-items: center;
+  width: 31px;
+  height: 31px;
+  border: 1px solid var(--color-accent);
+  color: var(--color-accent);
+  font: 24px/1 var(--font-display);
+}
+.logo b {
+  font-size: 11px;
+  line-height: 1.05;
+  letter-spacing: 0.1em;
+}
+.top p {
+  margin: 0;
+  line-height: 1.6;
+}
+.top a:not(.logo) {
+  color: #fff;
+  text-decoration: none;
+}
+.bottom {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  padding-top: 22px;
+  font-size: 11px;
+}
+.bottom span:last-child {
+  color: #e5b49a;
+}
+@media (min-width: 640px) {
+  .top {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+  .top > p {
+    text-align: right;
+  }
+}

@@ -1,0 +1,75 @@
+.hero {
+  position: relative;
+  min-height: 690px;
+  overflow: hidden;
+  background: #29302e;
+  color: #fff;
+}
+.photo {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(22, 29, 27, 0.88) 0%,
+      rgba(22, 29, 27, 0.68) 46%,
+      rgba(22, 29, 27, 0.26) 100%
+    ),
+    url("https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1800&q=85")
+      center/cover;
+}
+.content {
+  position: relative;
+  padding-top: 190px;
+  max-width: 680px;
+}
+.kicker {
+  color: #e5b49a;
+  font-size: 12px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+.content h1 {
+  max-width: 670px;
+  margin: 24px 0;
+  font: 400 clamp(48px, 7vw, 78px)/0.98 var(--font-display);
+  letter-spacing: -0.045em;
+}
+.subtitle {
+  max-width: 440px;
+  margin-bottom: 32px;
+  color: rgba(255, 255, 255, 0.76);
+  font-size: 16px;
+  line-height: 1.6;
+}
+.button span {
+  margin-left: 20px;
+  font-size: 19px;
+}
+.note {
+  position: absolute;
+  right: 0;
+  bottom: 42px;
+  display: flex;
+  gap: 18px;
+  align-items: start;
+  color: #fff;
+}
+.note span {
+  color: #e5b49a;
+  font: 14px var(--font-display);
+}
+.note p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 12px;
+  line-height: 1.4;
+}
+@media (max-width: 639px) {
+  .hero {
+    min-height: 650px;
+  }
+  .note {
+    display: none;
+  }
+}

@@ -1,0 +1,27 @@
+:root {
+  --color-paper: #f4f1ec;
+  --color-dark: #222a27;
+  --color-ink: #252724;
+  --color-muted: #727570;
+  --color-line: #d8d3cb;
+  --color-accent: #bb6e4b;
+  --color-accent-dark: #9d593a;
+  --font-body: Arial, sans-serif;
+  --font-display: Georgia, serif;
+}
+* {
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  margin: 0;
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+}
+button,
+input {
+  font-family: inherit;
+}

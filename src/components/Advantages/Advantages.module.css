@@ -1,0 +1,52 @@
+.section {
+  padding: 80px 0;
+  background: var(--color-dark);
+  color: #fff;
+}
+.section > div {
+  display: grid;
+  gap: 60px;
+}
+.intro span {
+  color: #e5b49a;
+  font-size: 11px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+.intro h2 {
+  margin: 18px 0 0;
+  font: 400 clamp(38px, 5vw, 54px)/0.98 var(--font-display);
+  letter-spacing: -0.04em;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 35px 20px;
+}
+.grid article {
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  padding-top: 16px;
+}
+.grid i {
+  color: #e5b49a;
+  font: normal 12px var(--font-display);
+}
+.grid h3 {
+  margin: 25px 0 10px;
+  font: 400 23px var(--font-display);
+}
+.grid p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.62);
+  font-size: 13px;
+  line-height: 1.55;
+}
+@media (min-width: 960px) {
+  .section > div {
+    grid-template-columns: 0.75fr 1.25fr;
+    gap: 100px;
+  }
+  .grid {
+    gap: 50px 38px;
+  }
+}
