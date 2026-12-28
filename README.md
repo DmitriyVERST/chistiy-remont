@@ -12,4 +12,4 @@
 
 1. Клонируй репозиторий:
    ```bash
-   git clone <ссылка-на-репозиторий>
+   git clone [<ссылка-на-репозиторий>](https://github.com/DmitriyVERST/chistiy-remont/tree/main)
